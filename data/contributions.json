@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "PrismaX-Team/AgentFrontierExam-Tasks",
-  "updatedAt": "2026-12-05T10:54:37.006856Z",
+  "updatedAt": "2026-12-05T13:36:05.784414Z",
   "proposals": [
     {
       "number": 49,
@@ -812,7 +812,7 @@
       },
       "kind": "new_task",
       "state": "open",
-      "gate": "success",
+      "gate": "failure",
       "assignments": [
         {
           "role": "domain",
